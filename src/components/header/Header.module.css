@@ -1,0 +1,16 @@
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.navigation-search {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+
+  @media screen and (min-width: 768px) {
+    flex-direction: row-reverse;
+    gap: 24px;
+  }
+}

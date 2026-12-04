@@ -1,0 +1,73 @@
+.main-page-cont {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.stories-cont {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.top-story-cont {
+  display: block;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.main-story {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  background-color: white;
+  padding: 12px;
+  border-radius: 6px;
+}
+
+.side-bar {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+@media screen and (min-width: 768px) {
+  .main-page-cont {
+    /* Removed height: 100vh so the page grows naturally */
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .stories-cont {
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    gap: 16px;
+    /* Ensures both columns stretch to match the tallest non-constrained item (the left column) */
+    align-items: stretch; 
+  }
+
+  .top-story-cont {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .main-story {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    background-color: white;
+    padding: 12px;
+    border-radius: 6px;
+  }
+
+  .side-bar {
+    /* Forces the sidebar to ignore its own content height and match the left column's height */
+    height: 0;
+    min-height: 100%;
+    overflow-y: auto;
+    gap: 8px;
+  }
+}
+
