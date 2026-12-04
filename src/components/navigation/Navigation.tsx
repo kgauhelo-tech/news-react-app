@@ -24,6 +24,7 @@ export const Navigation = () => {
         </div>
 
         <NavLink
+          onClick={() => setDisplayMenu(!displayMenu)}
           className={({ isActive }) =>
             isActive ? styles["link-active"] : styles["link"]
           }
@@ -32,6 +33,7 @@ export const Navigation = () => {
           Health
         </NavLink>
         <NavLink
+          onClick={() => setDisplayMenu(!displayMenu)}
           className={({ isActive }) =>
             isActive ? styles["link-active"] : styles["link"]
           }
@@ -40,6 +42,7 @@ export const Navigation = () => {
           Technology
         </NavLink>
         <NavLink
+          onClick={() => setDisplayMenu(!displayMenu)}
           className={({ isActive }) =>
             isActive ? styles["link-active"] : styles["link"]
           }
@@ -48,6 +51,7 @@ export const Navigation = () => {
           Science
         </NavLink>
         <NavLink
+          onClick={() => setDisplayMenu(!displayMenu)}
           className={({ isActive }) =>
             isActive ? styles["link-active"] : styles["link"]
           }
@@ -56,6 +60,7 @@ export const Navigation = () => {
           Education
         </NavLink>
         <NavLink
+          onClick={() => setDisplayMenu(!displayMenu)}
           className={({ isActive }) =>
             isActive ? styles["link-active"] : styles["link"]
           }
@@ -64,6 +69,7 @@ export const Navigation = () => {
           Finance
         </NavLink>
         <NavLink
+          onClick={() => setDisplayMenu(!displayMenu)}
           className={({ isActive }) =>
             isActive ? styles["link-active"] : styles["link"]
           }
