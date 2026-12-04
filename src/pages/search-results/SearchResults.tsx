@@ -35,7 +35,6 @@ export const SearchResults = () => {
           content: data.articles[i].content,
           source: data.articles[i].url,
         };
-        console.log(newStory.source);
         storiesContainer.push(newStory);
       }
       setStories(storiesContainer);
@@ -48,7 +47,7 @@ export const SearchResults = () => {
 
   const navigate = useNavigate();
   function handleNavigateBack() {
-    navigate("/");
+    navigate(-1);
   }
 
   return (
