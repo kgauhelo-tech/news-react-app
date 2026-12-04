@@ -35,7 +35,7 @@ export const ArticlePage: React.FC<articlePageProps> = ({ stories }) => {
 
   const navigate = useNavigate();
   function handleNavigateBack() {
-    navigate("/");
+    navigate(-1);
   }
 
   return (
