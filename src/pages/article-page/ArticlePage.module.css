@@ -1,0 +1,35 @@
+.title-cont {
+    padding-bottom: 16px;
+}
+
+.heading-container {
+  display: flex;
+  padding-bottom: 16px;
+}
+
+.left-cont {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.left-cont button {
+  padding: 4px;
+  border: none;
+  background-color: aliceblue;
+  border-radius: 50%;
+}
+
+.image-cont {
+  padding-bottom: 16px;
+}
+
+.image-cont img {
+  border-radius: 4px;
+}
+
+.text-cont {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
