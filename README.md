@@ -32,5 +32,8 @@ This is to demonstrate my understanding of components, props, state, hooks and A
 
 # Setup instructions
 
-- Clone the applciation from Github using: `https://github.com/kgauhelo-tech/news-react-app.git`
-- Clone
+- Clone the applcation from Github using: `git clone https://github.com/kgauhelo-tech/news-react-app.git`
+- Navigate to the dev branch using: `git switch dev`
+- Install the required node packages using: `pnpm install`
+- Run and test the application using: `pnpm run dev`
+- Follow the link provided to view the appliation
