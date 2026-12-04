@@ -17,6 +17,7 @@ export const ArticlePage: React.FC<articlePageProps> = ({ stories }) => {
     datePublished: "",
     urlImage: "",
     content: "",
+    source: "",
   });
   const { id } = useParams();
 
@@ -74,7 +75,7 @@ export const ArticlePage: React.FC<articlePageProps> = ({ stories }) => {
             {story.content}
             <br />
             <a
-              href=""
+              href={story.source}
               style={{
                 cursor: "pointer",
                 color: "black",
